@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #hello{
+            /* animation:myanime  2s  5 */
+            animation-name: myanime;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+        #welcome{
+            animation:slidein 5s infinite
+        }
+        .mydiv{
+            background-color: blanchedalmond;
+            width: 200px;
+            height: 200px;
+            animation-name: spin;
+            animation-duration: 2s;
+            animation-iteration-count: 5;
+        }
+        @keyframes spin{
+            0%{
+                transform:rotate(0deg);
+                background-color: blue;}
+            50%{
+                transform: rotate(180deg);
+                background-color: darkmagenta;
+                }
+            100%{
+                transform: rotate(360deg);
+                background-color: yellow;
+            }
+        }
+        @keyframes myanime{
+            0%{ color: yellow;}
+            50%{color:blue}
+            100%{color:red}
+        }
+        @keyframes slidein{
+            from{
+                color:blue;
+                transform: translateX(0px);
+            }
+            to{
+                color:red;
+                transform: translateX(600px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 id="welcome">welcome to my site</h1>
+    <p id="hello">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis tempore eius, ad voluptates cum omnis vero quia officia pariatur aliquid? Eligendi ipsam qui eum totam vitae sapiente itaque, mollitia ab.</p>
+<div class="mydiv">
+    <p>animation</p>
+</div>
+</body>
+</html>

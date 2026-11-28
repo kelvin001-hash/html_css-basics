@@ -1,0 +1,33 @@
+h2{
+    color:blue;
+    text-align: center;
+}
+form{
+    width:300px;
+    margin:50px auto;
+    border:1px solid purple;
+    padding: 20px;
+    border-radius: 5px;
+    font-family: aakar;
+}
+
+button{
+    background-color: gold;
+    border: none;
+    width: 100%;
+    border-radius: 5px;
+    color:purple;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+input{
+    border: 1px solid lightpink;
+    border-radius: 3px;
+    width: 100%;
+
+}
+label{
+  font-weight: bold;
+    display: block;
+}
